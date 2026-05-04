@@ -1,0 +1,6 @@
+{
+  "name": "AI Symphony: Neural Music Generator",
+  "description": "An AI-powered music generation tool that uses deep learning patterns to compose MIDI sequences based on genre and mood.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

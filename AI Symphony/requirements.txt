@@ -1,0 +1,5 @@
+tensorflow>=2.15.0
+music21>=9.1.0
+numpy>=1.23.5
+glob2
+h5py
